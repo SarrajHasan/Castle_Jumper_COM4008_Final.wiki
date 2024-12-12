@@ -1,6 +1,6 @@
 We used the assets store to find some assets, and then we picked a couple e.g. pixel art platformer- Village Props which we used for the platforms and some background items, we also included the Knight Spree Sheet asset which we used for the character of the game
 
-Asset list
+# Asset list
 
 malikarslan6162. “Slime Enemy - Pixel Art | 2D Characters | Unity Asset Store.” Assetstore.unity.com, 7 Oct. 2022, assetstore.unity.com/packages/2d/characters/slime-enemy-pixel-art-228568. Accessed 8 Nov. 2024.
 
