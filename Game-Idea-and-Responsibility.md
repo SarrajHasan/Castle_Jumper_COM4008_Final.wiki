@@ -1,4 +1,4 @@
-# Welcome to the Castle_Jumper_COM4008 wiki!
+# Timeline for the Project!
 
 We discussed the game idea on the 28th October
 
