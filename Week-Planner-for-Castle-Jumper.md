@@ -9,6 +9,8 @@ Create a project plan and timeline.
 
 Set up the development environment and tools.
 
+Begin designing the main character (knight) and basic game mechanics (movement, jumping).
+
 ![Starter Plan](https://github.com/user-attachments/assets/c0eefc85-8a54-4e34-81bd-1c65d64c3ce4)
 
 
