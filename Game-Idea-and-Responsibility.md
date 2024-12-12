@@ -1,0 +1,17 @@
+Welcome to the Castle_Jumper_COM4008 wiki!
+
+We discussed the game idea on the 28th October
+
+We settled on the game idea on 29th October
+
+On the 5th of November, we divided the Responsibility of who's doing what
+
+Harrison will on doing the first part of the game code
+
+Sarraj will be doing the second part of the game code
+
+Rabia will be writing the presentation
+
+Kevin will be doing the game design Documentation
+
+ 
