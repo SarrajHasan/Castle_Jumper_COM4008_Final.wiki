@@ -11,7 +11,7 @@ Harrison will be doing the first part of the game code
 
 Sarraj will be doing the second part of the game code and the artwork.
 
-Rabia will be writing the presentation and the artwork.
+Rabia will be writing the presentation and helping with the artwork.
 
 Kevin will be doing the game design Documentation
 
