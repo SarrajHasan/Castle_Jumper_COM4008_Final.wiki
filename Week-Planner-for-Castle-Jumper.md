@@ -9,6 +9,9 @@ Create a project plan and timeline.
 
 Set up the development environment and tools.
 
+![WhatsApp Image 2024-12-12 at 13 08 10_11720364](https://github.com/user-attachments/assets/28bd30e2-d0bd-43a4-811d-499a9c57bd1f)
+
+
 Begin designing the main character (knight) and basic game mechanics (movement, jumping).
 ## Week 2: Basic Game Mechanics and Level Design
 
