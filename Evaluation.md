@@ -1,6 +1,7 @@
+# Teamwork
 Our group worked hard and to make this game possible, it allowed us to increase our skill to be able to work as a group, we started by discussing the idea of the game which was interesting to hear. 
 We ended up to settling on creating a game based on geometry dash but with our own style to it. We divided responsibilities between the four of us to make the workload easier for us and for everyone to be a part of creating the game. 
-
+# Enhancing CastleJunmper
 The game had a solid foundation with its engaging storyline and strategic elements. Adding more character development, variety in enemies, and enhancing the gameplay with power-ups and diverse level designs can become an even more captivating and enjoyable experience for players. The game "Castle Jumper" proceeded very well, with most of the core features and requirements implemented. 
-
+# Future Goals for Castle Jumper
 The storyline, character attributes, and game mechanics are well-defined and functional. Some features, such as the resurrection chances icon and additional character attributes (magic and strength), couldn't be added to the complexity and time restriction. Overall, the game met its objectives in providing an engaging experience for players. In the future, we aim to make more levels, a longer level, more incentives, and also fix some issues we had, such as the double jump and many more highlighted in the GitHub “issues.”
